@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Task manager</title>
+  
+<!--Links-->
+  <link rel="stylesheet" href="style.css">
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <link rel="icon" type="image/png" href="style.css">
+
+  <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+
+</head>
+<body>
+ 
+  <!--Title-->
+  <h2 class="text-white p-3 bg-primary">Task manager</h2>
+
+  <!--Form to add task-->
+  <div id="taskform" class="text-center">
+
+    <!--Title for task-->
+    <div class="form-group">
+      <input type="text" id="taskTitle" placeholder="Enter title"  class="form-control mx-auto mt-4 m-2 w-50 ">
+    </div>
+
+    <!--description for task-->
+    <div class="form-group">
+      <textarea name="description" id="taskDesc" placeholder="Enter description here"  class="form-control mx-auto m-2 w-50"></textarea>
+    </div>
+
+    <!--add task-->
+    <div id="btns">
+      <button type="submit" onclick="addTask()" id="btntasks" class="btn btn-primary mb-3 w-50" >Add task</button>
+    </div>
+
+    <!--Select for choose how print tasks-->
+    <select class="form-select form-select-lg m-auto text-center w-50 mb-3" id="filter" onchange="displayTasks()">
+      <option value="all">All tasks</option>
+      <option value="completed">Completed</option>
+      <option value="incompleted">Incompleted</option>
+    </select>
+  </div>
+
+  <!--This place has tasks-->
+  <div id="taskList" class="mx-auto w-75"></div>
+
+  <script src="script.js"></script>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
